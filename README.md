@@ -2,7 +2,6 @@
 <p align="center">
   <b>Embedded Systems & Robotics Engineer</b><br>
   Seville / Córdoba, Spain · Remote ready<br>
-  Bertrandt Technology Spain
 </p>
 
 ---
